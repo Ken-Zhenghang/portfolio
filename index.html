@@ -3,258 +3,305 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Zhenghang (Ken) Li — Data-Driven Analytics & Operations. MS Project Management @ Northeastern. H1B · Targeting DA/BA/PM-Data roles in California.">
-<meta property="og:title" content="Zhenghang (Ken) Li — Portfolio">
-<meta property="og:description" content="Data-driven operations analyst with 3+ years in logistics analytics. MS PM @ Northeastern. Open to DA/BA/PM-Data roles in CA.">
+<meta name="description" content="Zhenghang (Ken) Li — Program Manager & Data Analyst. KPI systems, reporting automation, and cross-functional programs at scale. M.S. Project Management, Northeastern.">
+<meta property="og:title" content="Zhenghang (Ken) Li — Program Management & Data Analytics">
+<meta property="og:description" content="250K parcels/day. Lowest cost per unit nationwide. Program management meets data analytics.">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://ken-zhenghang.github.io/portfolio/">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📊</text></svg>">
-<title>Zhenghang (Ken) Li — Portfolio</title>
+<title>Zhenghang (Ken) Li — Program Management & Data Analytics</title>
 <style>
-  :root {
-    --bg: #ffffff; --text: #1a1a2e; --muted: #6b7280;
-    --accent: #2563eb; --surface: #f8fafc; --border: #e2e8f0;
-    --green: #059669;
-  }
-  [data-theme="dark"] {
-    --bg: #0f172a; --text: #e2e8f0; --muted: #94a3b8;
-    --accent: #60a5fa; --surface: #1e293b; --border: #334155;
-    --green: #34d399;
-  }
-  #theme-toggle {
-    background: none; border: 1px solid var(--border); border-radius: 8px;
-    padding: 6px 10px; cursor: pointer; font-size: 16px; line-height: 1;
-    color: var(--text); transition: background 0.2s;
-  }
-  #theme-toggle:hover { background: var(--surface); }
-  * { margin:0; padding:0; box-sizing:border-box; }
-  body { font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; color:var(--text); background:var(--bg); line-height:1.6; }
-
-  nav { display:flex; justify-content:space-between; align-items:center; padding:20px 40px; max-width:1000px; margin:0 auto; }
-  nav .logo { font-size:18px; font-weight:700; }
-  nav .logo span { color:var(--accent); }
-  nav a { color:var(--muted); text-decoration:none; margin-left:24px; font-size:14px; }
-  nav a:hover { color:var(--accent); }
-
-  .hero { text-align:center; padding:80px 20px 60px; max-width:700px; margin:0 auto; }
-  .hero h1 { font-size:36px; font-weight:800; letter-spacing:-1px; }
-  .hero h1 span { color:var(--accent); }
-  .hero p { color:var(--muted); font-size:17px; margin-top:12px; }
-  .hero .badges { margin-top:20px; display:flex; gap:8px; justify-content:center; flex-wrap:wrap; }
-  .hero .badge { background:var(--surface); border:1px solid var(--border); border-radius:20px; padding:6px 16px; font-size:13px; }
-
-  .hero .cta { margin-top:24px; display:flex; gap:12px; justify-content:center; }
-  .hero .cta a { padding:10px 24px; border-radius:8px; font-size:14px; font-weight:500; text-decoration:none; }
-  .cta .primary { background:var(--accent); color:#fff; }
-  .cta .secondary { background:var(--surface); border:1px solid var(--border); color:var(--text); }
-
-  section { max-width:900px; margin:0 auto 60px; padding:0 20px; }
-  section h2 { font-size:22px; margin-bottom:20px; text-align:center; }
-
-  /* About Me */
-  .about { max-width:700px; margin:0 auto 60px; padding:0 20px; }
-  .about h2 { font-size:22px; margin-bottom:16px; text-align:center; }
-  .about p { color:var(--muted); font-size:15px; line-height:2.0; }
-  .about .highlight { color:var(--accent); font-weight:500; }
-
-  .projects { display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:20px; }
-  .project-card { background:var(--surface); border:1px solid var(--border); border-radius:12px; padding:24px; transition: transform 0.2s, box-shadow 0.2s; }
-  .project-card:hover { transform: translateY(-3px); box-shadow: 0 8px 24px rgba(0,0,0,0.10); }
-  .project-card h3 { font-size:17px; margin-bottom:6px; }
-  .project-card h3 a { color:var(--text); text-decoration:none; }
-  .project-card h3 a:hover { color:var(--accent); }
-  .project-card .desc { color:var(--muted); font-size:14px; margin-bottom:12px; }
-  .project-card .tags { display:flex; gap:6px; flex-wrap:wrap; }
-  .project-card .tag { background:var(--bg); border:1px solid var(--border); border-radius:4px; padding:2px 8px; font-size:11px; color:var(--muted); }
-
-  .skills-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:16px; }
-  .skill-group { background:var(--surface); border:1px solid var(--border); border-radius:12px; padding:20px; }
-  .skill-group h3 { font-size:14px; color:var(--accent); margin-bottom:10px; }
-  .skill-group ul { list-style:none; }
-  .skill-group li { font-size:14px; color:var(--muted); padding:3px 0; }
-  .skill-group li::before { content:"▹ "; color:var(--accent); }
-
-  /* Contact */
-  .contact { max-width:600px; margin:0 auto 60px; padding:0 20px; text-align:center; }
-  .contact h2 { font-size:22px; margin-bottom:20px; }
-  .contact-links { display:flex; justify-content:center; gap:32px; flex-wrap:wrap; }
-  .contact-item { display:flex; flex-direction:column; align-items:center; gap:4px; }
-  .contact-item .icon { font-size:28px; }
-  .contact-item .label { font-size:12px; color:var(--muted); text-transform:uppercase; letter-spacing:0.5px; }
-  .contact-item .value { font-size:14px; }
-  .contact-item .value a { color:var(--accent); text-decoration:none; }
-  .contact-item .value a:hover { text-decoration:underline; }
-
-  .footer { text-align:center; padding:40px 20px; border-top:1px solid var(--border); max-width:900px; margin:0 auto; }
-  .footer p { color:var(--muted); font-size:13px; }
-  .footer a { color:var(--accent); text-decoration:none; }
-
-  #back-to-top {
-    position: fixed; bottom: 24px; right: 24px;
-    width: 40px; height: 40px; border-radius: 50%;
-    background: var(--accent); color: #fff; border: none;
-    font-size: 18px; cursor: pointer; opacity: 0; pointer-events: none;
-    transition: opacity 0.3s; z-index: 100;
-  }
-  #back-to-top.visible { opacity: 1; pointer-events: auto; }
-  #back-to-top:hover { opacity: 0.85; }
-
-  @media (max-width:640px) {
-    nav { flex-direction:column; gap:12px; padding:16px; }
-    nav a { margin-left:0; margin-right:16px; }
-    .hero h1 { font-size:26px; }
-    .hero { padding:50px 16px 40px; }
-    .hero .cta { flex-direction:column; align-items:center; }
-    .contact-links { flex-direction:column; gap:16px; }
-    .about p { font-size:14px; }
-  }
+:root{--bg:#070b14;--bg2:#0b1220;--text:#eef2f8;--muted:#9fb0c3;--accent:#4f8cff;--accent2:#22d3ee;--accent3:#a78bfa;--card:rgba(255,255,255,.045);--border:rgba(255,255,255,.10)}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",sans-serif;background:var(--bg);color:var(--text);line-height:1.65;overflow-x:hidden}
+::selection{background:var(--accent);color:#fff}
+a{color:var(--accent2);text-decoration:none}
+#progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--accent),var(--accent2),var(--accent3));z-index:200;transition:width .1s linear}
+.aurora{position:fixed;inset:0;z-index:-2;overflow:hidden;background:radial-gradient(1000px 600px at 80% -10%,rgba(79,140,255,.22),transparent 60%),radial-gradient(800px 500px at 10% 10%,rgba(34,211,238,.14),transparent 60%),radial-gradient(900px 700px at 50% 110%,rgba(167,139,250,.16),transparent 60%),var(--bg)}
+.aurora::before,.aurora::after{content:"";position:absolute;width:55vmax;height:55vmax;border-radius:50%;filter:blur(90px);opacity:.5;animation:drift 22s ease-in-out infinite alternate}
+.aurora::before{background:radial-gradient(circle,rgba(79,140,255,.5),transparent 65%);top:-20vmax;right:-15vmax}
+.aurora::after{background:radial-gradient(circle,rgba(34,211,238,.4),transparent 65%);bottom:-25vmax;left:-15vmax;animation-delay:-11s}
+@keyframes drift{from{transform:translate(0,0) scale(1)}to{transform:translate(-6vmax,4vmax) scale(1.15)}}
+.grid-overlay{position:fixed;inset:0;z-index:-1;background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:56px 56px;mask-image:radial-gradient(ellipse 90% 60% at 50% 0%,#000 30%,transparent 75%)}
+nav{position:sticky;top:0;z-index:100;backdrop-filter:blur(14px);background:rgba(7,11,20,.62);border-bottom:1px solid var(--border)}
+.nav-in{max-width:1080px;margin:0 auto;padding:16px 28px;display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}
+.logo{font-weight:800;font-size:18px;letter-spacing:.2px}.logo span{background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+nav .links a{color:var(--muted);margin-left:24px;font-size:14px;transition:color .25s}
+nav .links a:hover{color:var(--text)}
+.hero{max-width:920px;margin:0 auto;padding:110px 22px 70px;text-align:center}
+.eyebrow{display:inline-block;padding:6px 16px;border:1px solid var(--border);border-radius:999px;background:var(--card);font-size:13px;color:var(--muted);letter-spacing:.4px}
+.eyebrow i{display:inline-block;width:8px;height:8px;border-radius:50%;background:#34d399;margin-right:8px;animation:pulse 2s infinite}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(52,211,153,.55)}50%{box-shadow:0 0 0 7px rgba(52,211,153,0)}}
+.hero h1{font-size:clamp(38px,6.4vw,64px);line-height:1.08;letter-spacing:-1.2px;margin-top:26px;font-weight:850}
+.grad{background:linear-gradient(92deg,var(--accent),var(--accent2) 55%,var(--accent3));-webkit-background-clip:text;background-clip:text;color:transparent;background-size:200% 100%;animation:shine 6s ease-in-out infinite}
+@keyframes shine{0%,100%{background-position:0% 50%}50%{background-position:100% 50%}}
+.hero p{color:var(--muted);font-size:clamp(16px,2.2vw,19px);max-width:720px;margin:22px auto 0}
+.badges{margin-top:28px;display:flex;gap:9px;justify-content:center;flex-wrap:wrap}
+.badge{background:var(--card);border:1px solid var(--border);border-radius:999px;padding:7px 15px;font-size:13px;color:var(--muted);transition:.3s}
+.badge:hover{color:var(--text);border-color:rgba(79,140,255,.6);transform:translateY(-2px)}
+.cta{margin-top:34px;display:flex;gap:13px;justify-content:center;flex-wrap:wrap}
+.btn{padding:13px 26px;border-radius:12px;font-size:15px;font-weight:650;transition:.3s;display:inline-block}
+.btn.primary{background:linear-gradient(92deg,var(--accent),#2f6bff);color:#fff;box-shadow:0 10px 32px rgba(79,140,255,.38)}
+.btn.primary:hover{transform:translateY(-3px);box-shadow:0 16px 40px rgba(79,140,255,.5)}
+.btn.ghost{background:var(--card);border:1px solid var(--border);color:var(--text)}
+.btn.ghost:hover{transform:translateY(-3px);border-color:rgba(34,211,238,.55)}
+.scroll-hint{margin-top:64px;color:var(--muted);font-size:12px;letter-spacing:2.5px;text-transform:uppercase;animation:bob 2.4s ease-in-out infinite}
+@keyframes bob{0%,100%{transform:translateY(0);opacity:.65}50%{transform:translateY(7px);opacity:1}}
+.marquee{border-top:1px solid var(--border);border-bottom:1px solid var(--border);padding:16px 0;overflow:hidden;white-space:nowrap;background:rgba(255,255,255,.02)}
+.marquee .track{display:inline-block;animation:scroll 30s linear infinite;color:var(--muted);font-size:14px;letter-spacing:1.6px;text-transform:uppercase}
+.marquee:hover .track{animation-play-state:paused}
+@keyframes scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+section{max-width:1020px;margin:0 auto;padding:86px 22px 10px}
+.kicker{text-align:center;color:var(--accent2);font-size:12px;font-weight:700;letter-spacing:3px;text-transform:uppercase}
+section h2{text-align:center;font-size:clamp(27px,4vw,36px);letter-spacing:-.6px;margin:10px 0 8px}
+.sub{text-align:center;color:var(--muted);font-size:15px;margin-bottom:40px}
+.reveal{opacity:0;transform:translateY(34px);transition:opacity .85s cubic-bezier(.2,.65,.25,1),transform .85s cubic-bezier(.2,.65,.25,1)}
+.reveal.in{opacity:1;transform:none}
+.metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(165px,1fr));gap:16px}
+.metric{background:var(--card);border:1px solid var(--border);border-radius:18px;padding:28px 18px;text-align:center;backdrop-filter:blur(8px);transition:.35s}
+.metric:hover{transform:translateY(-5px);border-color:rgba(79,140,255,.55);box-shadow:0 18px 38px rgba(0,0,0,.35)}
+.metric b{display:block;font-size:36px;font-weight:850;background:linear-gradient(92deg,#fff,var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.metric span{color:var(--muted);font-size:13px}
+.timeline{position:relative;max-width:820px;margin:0 auto;padding-left:34px}
+.timeline::before{content:"";position:absolute;left:9px;top:6px;bottom:6px;width:2px;background:linear-gradient(180deg,var(--accent),var(--accent2),var(--accent3));opacity:.55;border-radius:2px}
+.job{position:relative;margin-bottom:38px;background:var(--card);border:1px solid var(--border);border-radius:18px;padding:26px 28px;transition:.35s}
+.job:hover{border-color:rgba(79,140,255,.5);transform:translateX(4px)}
+.job::before{content:"";position:absolute;left:-33px;top:30px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:3px solid var(--accent2);box-shadow:0 0 16px rgba(34,211,238,.65)}
+.job h3{font-size:18px}.job .meta{color:var(--accent2);font-size:13px;margin:4px 0 12px;font-weight:600}
+.job ul{margin-left:18px;color:var(--muted);font-size:15px}
+.job li{margin:5px 0}.job li::marker{color:var(--accent)}
+.projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:20px}
+.card{position:relative;background:var(--card);border:1px solid var(--border);border-radius:20px;padding:28px;overflow:hidden;transition:transform .35s,border-color .35s,box-shadow .35s;transform-style:preserve-3d;will-change:transform}
+.card::before{content:"";position:absolute;inset:0;background:radial-gradient(420px circle at var(--mx,50%) var(--my,50%),rgba(79,140,255,.16),transparent 45%);opacity:0;transition:opacity .35s;pointer-events:none}
+.card:hover::before{opacity:1}
+.card:hover{border-color:rgba(79,140,255,.55);box-shadow:0 22px 44px rgba(0,0,0,.4)}
+.card .icon{font-size:30px;margin-bottom:14px}
+.card h3{font-size:17px;margin-bottom:9px}.card h3 a{color:var(--text)}.card h3 a:hover{color:var(--accent2)}
+.card p{color:var(--muted);font-size:14.5px;margin-bottom:16px}
+.tags{display:flex;gap:7px;flex-wrap:wrap}
+.tag{border:1px solid var(--border);border-radius:999px;padding:3px 11px;font-size:11.5px;color:var(--muted);background:rgba(255,255,255,.03)}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(215px,1fr));gap:16px}
+.skill{background:var(--card);border:1px solid var(--border);border-radius:18px;padding:24px;transition:.35s}
+.skill:hover{transform:translateY(-4px);border-color:rgba(167,139,250,.55)}
+.skill h3{font-size:13px;letter-spacing:1.6px;text-transform:uppercase;color:var(--accent2);margin-bottom:14px}
+.skill li{list-style:none;color:var(--muted);font-size:14.5px;padding:4px 0}
+.skill li::before{content:"▹ ";color:var(--accent)}
+.looking{position:relative;border-radius:24px;padding:52px 34px;text-align:center;background:linear-gradient(135deg,rgba(79,140,255,.16),rgba(34,211,238,.08),rgba(167,139,250,.16));border:1px solid rgba(79,140,255,.35);overflow:hidden}
+.looking h2{margin-top:0}
+.looking p{color:#c6d4e4;max-width:700px;margin:14px auto 26px;font-size:16.5px}
+.contact{text-align:center;padding-bottom:80px}
+.contact .row{display:flex;justify-content:center;gap:18px;flex-wrap:wrap;margin-top:8px}
+.contact a.card-link{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:20px 30px;color:var(--text);transition:.3s;min-width:215px}
+.contact a.card-link:hover{transform:translateY(-4px);border-color:rgba(34,211,238,.55)}
+.contact .label{font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:2px;margin-bottom:5px}
+footer{text-align:center;padding:38px 20px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
+@media(max-width:640px){.hero{padding:74px 18px 54px}nav .links a{margin-left:15px}.timeline{padding-left:26px}.job{padding:22px}.job::before{left:-25px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
 </style>
 </head>
 <body>
+<div id="progress"></div>
+<div class="aurora"></div><div class="grid-overlay"></div>
 
-<nav>
+<nav><div class="nav-in">
   <div class="logo">Zhenghang <span>Li</span></div>
-  <div>
-    <a href="#about">About</a>
-    <a href="#projects">Projects</a>
-    <a href="#skills">Skills</a>
-    <a href="#contact">Contact</a>
-    <button id="theme-toggle" aria-label="Toggle dark mode" title="Toggle dark mode">🌙</button>
-  </div>
-</nav>
+  <div class="links"><a href="#impact">Impact</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div>
+</div></nav>
 
-<section class="hero">
-  <h1>Data-Driven <span>Analytics & Operations</span></h1>
-  <p>Pickup Supervisor @ Gofo Inc. · MS Project Management @ Northeastern University (2023) · 3+ years in logistics operations analytics · Targeting DA / BA / PM-Data roles in California.</p>
+<header class="hero">
+  <span class="eyebrow reveal in"><i></i>Open to program &amp; data roles — SF Bay Area / Los Angeles</span>
+  <h1>Program Management<br>meets <span class="grad">Data Analytics</span></h1>
+  <p>I'm Ken Li. I run a regional operations program handling ~250,000 parcels a day — and I build the KPI systems, dashboards, and automation that make decisions at that scale possible. M.S. in Project Management, Northeastern University.</p>
   <div class="badges">
-    <span class="badge">&#127758; H1B · Open to CA</span>
-    <span class="badge">&#128202; Data Analyst</span>
-    <span class="badge">&#128203; Business Analyst</span>
-    <span class="badge">&#9881; Operations Analytics</span>
+    <span class="badge">📍 Chicago → SF Bay Area / LA</span>
+    <span class="badge">📊 SQL · Python · Tableau · Power BI</span>
+    <span class="badge">📋 Program &amp; Project Management</span>
+    <span class="badge">🌐 English / Mandarin</span>
   </div>
   <div class="cta">
-    <a href="resume.pdf" class="primary">Download Resume</a>
-    <a href="https://github.com/Ken-Zhenghang" class="secondary">View GitHub</a>
+    <a class="btn primary" href="resume-google.html">Resume — Program / Data</a>
+    <a class="btn ghost" href="resume-jd-sf.html">Resume — Logistics Ops</a>
+    <a class="btn ghost" href="https://github.com/Ken-Zhenghang">GitHub ↗</a>
+  </div>
+  <div class="scroll-hint">Scroll</div>
+</header>
+
+<div class="marquee"><div class="track" id="marquee-track"></div></div>
+
+<section id="impact">
+  <div class="kicker reveal">Impact</div>
+  <h2 class="reveal">Numbers that ship</h2>
+  <p class="sub reveal">Regional Pickup Supervisor, Great Lakes Region at Gofo — plus analytics work since 2023</p>
+  <div class="metrics">
+    <div class="metric reveal"><b><span class="count" data-target="250">0</span>K</b><span>parcels/day pickup volume</span></div>
+    <div class="metric reveal"><b>#1</b><span>lowest cost per unit nationwide</span></div>
+    <div class="metric reveal"><b><span class="count" data-target="15">0</span>+</b><span>regional markets expanded into</span></div>
+    <div class="metric reveal"><b><span class="count" data-target="35">0</span>%+</b><span>addressable customer base growth</span></div>
+    <div class="metric reveal"><b><span class="count" data-target="3000">0</span>+</b><span>documents automated (NLP pipelines)</span></div>
+    <div class="metric reveal"><b><span class="count" data-target="60">0</span>%</b><span>manual review time eliminated</span></div>
   </div>
 </section>
 
-<section class="about" id="about">
-  <h2>About Me</h2>
-  <p>
-    I'm a <span class="highlight">data-driven operations analyst</span> with 3+ years of experience in logistics and supply chain analytics, currently working as a Pickup Supervisor at <span class="highlight">Gofo Inc.</span>. I build dashboards that drive KPI decisions, automate data pipelines that eliminate manual reporting, and deliver actionable insights from complex operational datasets.
-  </p>
-  <p style="margin-top:12px;">
-    I hold an MS in Project Management from Northeastern University (2023). At Gofo Inc., I designed and maintained logistics KPI dashboards (Tableau &amp; Power BI) tracking pickup performance, cost trends, and driver utilization across regional operations. Previously, I worked with document automation and NLP pipelines at <span class="highlight">YangTze River</span>, processing 3,000+ unstructured documents. I'm currently on <span class="highlight">H1B</span> and actively seeking <span class="highlight">Data Analyst, Business Analyst, or PM-Data</span> opportunities in California.
-  </p>
+<section id="experience">
+  <div class="kicker reveal">Experience</div>
+  <h2 class="reveal">Operations leadership,<br>grounded in analytics</h2>
+  <p class="sub reveal">Four roles, one thread: turning operational data into decisions</p>
+  <div class="timeline">
+    <div class="job reveal">
+      <h3>Gofo — Regional Pickup Supervisor, Great Lakes Region</h3>
+      <div class="meta">Chicago, IL · May 2026 – Present</div>
+      <ul>
+        <li>Lead a regional operations program handling ~250,000 parcels/day with a team of 8 and ~30 frontline staff across Chicago and Cincinnati markets.</li>
+        <li>Own capacity and cost planning across regions, matching resources to demand, constraints, and service-level targets; achieved the lowest cost per unit nationwide.</li>
+        <li>Use SQL and Python to deduplicate customer address data and segment customers by order volume, guiding expansion to 15+ regional markets.</li>
+        <li>Built Python reporting workflows and dashboards for volume trends, SLA performance (first-scan induction rate), and week-over-week KPI reviews.</li>
+        <li>Segment customers and flag high-risk churn accounts for retention follow-up; drive root-cause analysis from KPI data.</li>
+      </ul>
+    </div>
+    <div class="job reveal">
+      <h3>YangTze River Consulting — Data Analyst</h3>
+      <div class="meta">Sep 2024 – Apr 2026</div>
+      <ul>
+        <li>Built document-query and resume-parsing automation (Flask, LangChain, spaCy, vector storage) for cross-functional consulting teams.</li>
+        <li>Processed 3,000+ unstructured documents through automated pipelines, cutting manual review time by 60% and improving extraction accuracy by 25%.</li>
+      </ul>
+    </div>
+    <div class="job reveal">
+      <h3>Clinpharma Consulting Global Group — Data Analyst</h3>
+      <div class="meta">May 2023 – Aug 2024</div>
+      <ul>
+        <li>Developed predictive and retention models on transactional and user-behavior data for distribution planning and churn analysis.</li>
+        <li>Delivered business analysis and visualization in Python and Tableau to support marketing decisions.</li>
+      </ul>
+    </div>
+    <div class="job reveal">
+      <h3>Global Technology Specialists Partners — Data Analyst &amp; Project Manager</h3>
+      <div class="meta">Jan 2023 – Apr 2023</div>
+      <ul>
+        <li>Managed end-to-end project lifecycle — requirements, sprint planning, risk tracking, stakeholder communication — delivering on time across a 4-month timeline.</li>
+        <li>Forecast product demand from user behavior and sales data to support supplier planning.</li>
+      </ul>
+    </div>
+  </div>
 </section>
 
 <section id="projects">
-  <h2>Featured Projects</h2>
+  <div class="kicker reveal">Projects</div>
+  <h2 class="reveal">Selected work</h2>
+  <p class="sub reveal">Analytics, automation, and applied AI — code on GitHub</p>
   <div class="projects">
-    <div class="project-card">
-      <h3><a href="https://github.com/Ken-Zhenghang/daily-push">&#128202; Daily Push — Job Tracker</a></h3>
-      <p class="desc">Automated multi-source job scraper + Telegram alert system for Data Analyst roles in SF, LA, and San Jose. Pulls from Greenhouse, Lever, Ashby, LinkedIn, and Indeed. Runs on GitHub Actions with scheduled daily execution.</p>
-      <div class="tags"><span class="tag">JavaScript</span><span class="tag">GitHub Actions</span><span class="tag">Telegram API</span><span class="tag">Web Scraping</span></div>
+    <div class="card reveal"><div class="icon">📈</div>
+      <h3>Logistics KPI Dashboard</h3>
+      <p>Tableau &amp; Power BI dashboards for regional logistics operations: pickup performance, cost trends, driver utilization, and SLA compliance, fed by SQL pipelines and used in weekly KPI reviews.</p>
+      <div class="tags"><span class="tag">Tableau</span><span class="tag">Power BI</span><span class="tag">SQL</span><span class="tag">KPI Reporting</span></div>
     </div>
-    <div class="project-card">
-      <h3>📈 Logistics KPI Dashboard</h3>
-      <p class="desc">Designed and maintained interactive Tableau &amp; Power BI dashboards for Gofo Inc.'s regional logistics operations — tracking pickup performance, cost-per-delivery trends, driver utilization rates, and SLA compliance. Built from real-world operational data with SQL-based ETL pipelines, enabling weekly KPI reviews and executive decision-making.</p>
-      <div class="tags"><span class="tag">Tableau</span><span class="tag">Power BI</span><span class="tag">SQL</span><span class="tag">ETL</span><span class="tag">KPI Reporting</span></div>
+    <div class="card reveal"><div class="icon">🔍</div>
+      <h3><a href="https://github.com/Ken-Zhenghang/customer-churn-analysis">Customer Churn Analysis ↗</a></h3>
+      <p>End-to-end churn modeling on 7,043 telecom records: EDA, feature engineering, XGBoost / LightGBM (best AUC 0.85), SHAP interpretability, and retention recommendations.</p>
+      <div class="tags"><span class="tag">Python</span><span class="tag">XGBoost</span><span class="tag">SHAP</span><span class="tag">Scikit-learn</span></div>
     </div>
-    <div class="project-card">
-      <h3><a href="https://github.com/Ken-Zhenghang/customer-churn-analysis">&#128270; Customer Churn Analysis</a></h3>
-      <p class="desc">End-to-end Python analytics project using the Telco Customer Churn dataset (Kaggle) with 7,043 telecom customer records. Features exploratory data analysis, feature engineering, and predictive modeling with Logistic Regression, Random Forest, XGBoost, and LightGBM. XGBoost achieved AUC of 0.85. Includes SHAP analysis for model interpretability and actionable business recommendations for churn reduction.</p>
-      <div class="tags"><span class="tag">Python</span><span class="tag">Pandas</span><span class="tag">Scikit-learn</span><span class="tag">XGBoost</span><span class="tag">LightGBM</span><span class="tag">SHAP</span><span class="tag">Matplotlib</span><span class="tag">Seaborn</span></div>
+    <div class="card reveal"><div class="icon">📝</div>
+      <h3><a href="https://github.com/Ken-Zhenghang/resume-parser">Resume Parser ↗</a></h3>
+      <p>Flask API that parses PDF/DOCX resumes into structured data with LangChain and LLM extraction, Pydantic validation, AWS S3 storage, API-key auth, and Docker deployment.</p>
+      <div class="tags"><span class="tag">Flask</span><span class="tag">LangChain</span><span class="tag">AWS S3</span><span class="tag">Docker</span></div>
     </div>
-    <div class="project-card">
-      <h3><a href="https://github.com/Ken-Zhenghang/resume-parser">&#128221; Resume Parser</a></h3>
-      <p class="desc">Production-ready Flask web application for parsing PDF/DOCX resumes using LangChain and OpenAI GPT models. Extracts structured information including education, work experience, projects, and skills with Pydantic data validation. Integrates with AWS S3 for secure file storage and provides RESTful API with key authentication. Achieved 25% improvement in extraction accuracy through custom NER configuration and domain-specific training.</p>
-      <div class="tags"><span class="tag">Flask</span><span class="tag">LangChain</span><span class="tag">OpenAI GPT</span><span class="tag">AWS S3</span><span class="tag">Pydantic</span><span class="tag">PyPDF2</span><span class="tag">Docker</span></div>
+    <div class="card reveal"><div class="icon">📊</div>
+      <h3><a href="https://github.com/Ken-Zhenghang/daily-push">Daily Push — Job Tracker ↗</a></h3>
+      <p>Automated multi-source job scraper with Telegram alerts for analyst roles in SF, LA, and San Jose, pulling from Greenhouse, Lever, Ashby, LinkedIn, and Indeed on a GitHub Actions schedule.</p>
+      <div class="tags"><span class="tag">JavaScript</span><span class="tag">GitHub Actions</span><span class="tag">Automation</span></div>
     </div>
-    <div class="project-card">
-      <h3><a href="https://github.com/Ken-Zhenghang/flower-chatbot">&#128172; Flower Chatbot</a></h3>
-      <p class="desc">Intelligent LangChain chatbot for flower shop operations combining document retrieval and SQL database query capabilities. Uses LangGraph's ReAct agent with dual knowledge sources: vector store for flower documentation and SQLite for real-time inventory queries. Features conversational memory, intelligent routing, and web interface. Processed 3,000+ unstructured documents, achieving 60% reduction in manual query time.</p>
-      <div class="tags"><span class="tag">Flask</span><span class="tag">LangChain</span><span class="tag">LangGraph</span><span class="tag">Qdrant</span><span class="tag">SQLite</span><span class="tag">OpenAI GPT</span><span class="tag">ReAct Agent</span></div>
+    <div class="card reveal"><div class="icon">💬</div>
+      <h3><a href="https://github.com/Ken-Zhenghang/flower-chatbot">Flower Chatbot ↗</a></h3>
+      <p>LangGraph ReAct agent combining document retrieval with SQL inventory queries, conversational memory, and intelligent routing between knowledge sources.</p>
+      <div class="tags"><span class="tag">LangGraph</span><span class="tag">Qdrant</span><span class="tag">SQLite</span><span class="tag">Flask</span></div>
     </div>
   </div>
 </section>
 
 <section id="skills">
-  <h2>Tech Stack</h2>
-  <div class="skills-grid">
-    <div class="skill-group">
-      <h3>Analytics &amp; BI</h3>
-      <ul><li>Python</li><li>SQL</li><li>Tableau</li><li>Power BI</li><li>Excel</li><li>Pandas</li></ul>
-    </div>
-    <div class="skill-group">
-      <h3>Tools &amp; Frameworks</h3>
-      <ul><li>Flask</li><li>NiceGUI</li><li>LangChain</li><li>spaCy</li><li>GitHub Actions</li><li>Jira</li></ul>
-    </div>
-    <div class="skill-group">
-      <h3>Databases</h3>
-      <ul><li>MySQL</li><li>SQL Server</li><li>MongoDB</li></ul>
-    </div>
-    <div class="skill-group">
-      <h3>Core Competencies</h3>
-      <ul><li>KPI Reporting</li><li>Operational Analytics</li><li>A/B Testing</li><li>Process Improvement</li><li>Agile/Scrum</li><li>Stakeholder Mgmt</li></ul>
-    </div>
+  <div class="kicker reveal">Skills</div>
+  <h2 class="reveal">What I bring to the team</h2>
+  <p class="sub reveal">Analytics depth, program discipline, automation instinct</p>
+  <div class="skills">
+    <div class="skill reveal"><h3>Analytics &amp; BI</h3><ul><li>Python</li><li>SQL</li><li>Tableau</li><li>Power BI</li><li>Excel</li><li>Pandas</li></ul></div>
+    <div class="skill reveal"><h3>Program &amp; Operations</h3><ul><li>Program / Project Management</li><li>Capacity Planning</li><li>Forecasting</li><li>KPI Reporting</li><li>Stakeholder Management</li><li>Agile / Scrum · Jira</li></ul></div>
+    <div class="skill reveal"><h3>Automation &amp; AI</h3><ul><li>LangChain / LangGraph</li><li>Flask</li><li>spaCy / NLP</li><li>GitHub Actions</li><li>Docker</li></ul></div>
+    <div class="skill reveal"><h3>Databases</h3><ul><li>MySQL</li><li>Microsoft SQL Server</li><li>MongoDB</li><li>SQLite</li></ul></div>
+  </div>
+</section>
+
+<section>
+  <div class="looking reveal">
+    <div class="kicker">Next chapter</div>
+    <h2>What I'm looking for</h2>
+    <p>Program management roles with a data-analytics core — Strategy &amp; Operations, data &amp; analytics programs, business analysis, or ads/gTech analytics — in the San Francisco Bay Area, and logistics operations roles in Los Angeles. Operations scale, analytics depth, and a track record of shipping programs cross-functionally.</p>
+    <a class="btn primary" href="mailto:lzh502@outlook.com">Let's talk</a>
   </div>
 </section>
 
 <section class="contact" id="contact">
-  <h2>Get in Touch</h2>
-  <div class="contact-links">
-    <div class="contact-item">
-      <div class="icon">&#128231;</div>
-      <div class="label">Email</div>
-      <div class="value"><a href="mailto:lzh502@outlook.com">lzh502@outlook.com</a></div>
-    </div>
-    <div class="contact-item">
-      <div class="icon">&#128279;</div>
-      <div class="label">LinkedIn</div>
-      <div class="value"><a href="https://www.linkedin.com/in/zhenghang-li/" target="_blank" rel="noopener">linkedin.com/in/zhenghang-li</a></div>
-    </div>
-    <div class="contact-item">
-      <div class="icon">&#128187;</div>
-      <div class="label">GitHub</div>
-      <div class="value"><a href="https://github.com/Ken-Zhenghang" target="_blank" rel="noopener">github.com/Ken-Zhenghang</a></div>
-    </div>
+  <div class="kicker reveal">Contact</div>
+  <h2 class="reveal">Get in touch</h2>
+  <p class="sub reveal">Usually replies within a day</p>
+  <div class="row">
+    <a class="card-link reveal" href="mailto:lzh502@outlook.com"><div class="label">Email</div>lzh502@outlook.com</a>
+    <a class="card-link reveal" href="https://www.linkedin.com/in/zhenghang-li/"><div class="label">LinkedIn</div>linkedin.com/in/zhenghang-li</a>
+    <a class="card-link reveal" href="https://github.com/Ken-Zhenghang"><div class="label">GitHub</div>github.com/Ken-Zhenghang</a>
   </div>
 </section>
 
-<div class="footer">
-  <p>&copy; 2026 Zhenghang Li &middot; Built with HTML/CSS &middot; <a href="https://github.com/Ken-Zhenghang">GitHub</a> &middot; <a href="https://www.linkedin.com/in/zhenghang-li/">LinkedIn</a></p>
-</div>
+<footer>© 2026 Zhenghang (Ken) Li · M.S. Project Management, Northeastern University (2023) · B.A. Wuhan University of Technology (2020)</footer>
 
-<button id="back-to-top" aria-label="Back to top">↑</button>
 <script>
 (function(){
-  const btn = document.getElementById('back-to-top');
-  window.addEventListener('scroll', () => {
-    btn.classList.toggle('visible', window.scrollY > 400);
-  });
-  btn.addEventListener('click', () => {
-    window.scrollTo({ top: 0, behavior: 'smooth' });
-  });
-  const toggle = document.getElementById('theme-toggle');
-  const saved = localStorage.getItem('theme');
-  if (saved === 'dark') {
-    document.documentElement.setAttribute('data-theme', 'dark');
-    toggle.textContent = '☀️';
-  }
-  toggle.addEventListener('click', () => {
-    const isDark = document.documentElement.getAttribute('data-theme') === 'dark';
-    if (isDark) {
-      document.documentElement.removeAttribute('data-theme');
-      localStorage.setItem('theme', 'light');
-      toggle.textContent = '🌙';
-    } else {
-      document.documentElement.setAttribute('data-theme', 'dark');
-      localStorage.setItem('theme', 'dark');
-      toggle.textContent = '☀️';
-    }
+  var words=["SQL","Python","Tableau","Power BI","Program Management","Capacity Planning","KPI Systems","Forecasting","LangChain","Automation","Stakeholder Management","Root Cause Analysis"];
+  var line=words.join("  ✦  ")+"  ✦  ";
+  document.getElementById('marquee-track').textContent=line+line;
+
+  var bar=document.getElementById('progress');
+  addEventListener('scroll',function(){
+    var h=document.documentElement;
+    bar.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%';
+  },{passive:true});
+
+  var io=new IntersectionObserver(function(es){
+    es.forEach(function(e,i){
+      if(e.isIntersecting){
+        e.target.style.transitionDelay=(Math.min(i,5)*70)+'ms';
+        e.target.classList.add('in');
+        io.unobserve(e.target);
+      }
+    });
+  },{threshold:.12});
+  document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
+
+  var cio=new IntersectionObserver(function(es){
+    es.forEach(function(e){
+      if(!e.isIntersecting)return;
+      cio.unobserve(e.target);
+      var target=+e.target.dataset.target,start=null;
+      function step(ts){
+        if(!start)start=ts;
+        var p=Math.min((ts-start)/1500,1);
+        var eased=1-Math.pow(1-p,3);
+        e.target.textContent=Math.round(target*eased).toLocaleString();
+        if(p<1)requestAnimationFrame(step);
+      }
+      requestAnimationFrame(step);
+    });
+  },{threshold:.5});
+  document.querySelectorAll('.count').forEach(function(el){cio.observe(el)});
+
+  document.querySelectorAll('.card').forEach(function(card){
+    card.addEventListener('mousemove',function(ev){
+      var r=card.getBoundingClientRect();
+      var x=(ev.clientX-r.left)/r.width,y=(ev.clientY-r.top)/r.height;
+      card.style.setProperty('--mx',(x*100)+'%');
+      card.style.setProperty('--my',(y*100)+'%');
+      card.style.transform='perspective(900px) rotateX('+((0.5-y)*6)+'deg) rotateY('+((x-0.5)*6)+'deg) translateY(-4px)';
+    });
+    card.addEventListener('mouseleave',function(){card.style.transform=''});
   });
 })();
 </script>
 </body>
-</html><!-- Force update Mon May 25 02:15:10 CDT 2026 -->
+</html>
