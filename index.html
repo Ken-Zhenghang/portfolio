@@ -392,6 +392,15 @@ footer .lede{color:rgba(244,241,230,.8)}
     <h2 class="reveal">Projects with<br>a job to do.</h2>
     <div class="proj-grid">
       <article class="proj reveal">
+        <div class="tag">Internal Tool · Reporting System</div>
+        <h3>TaskRunner v2</h3>
+        <div class="metric">Saves roughly 1–2 hours of manual reporting work · used daily by 3–4 teammates</div>
+        <p><b>Problem:</b> daily pickup reporting meant stitching together exports from multiple channels by hand — slow, and every analyst defined the numbers slightly differently.</p>
+        <p><b>Approach:</b> I built a nine-page internal reporting tool: daily and weekly order trends, driver weekly analysis, and channel reports. The design details that matter: a lagged first-scan queue that tracks each day's parcels across the following days, business-day cutoff rules encoded into the pipeline, cross-channel deduplication by tracking number, and driver master data centralized in one place so every page reads the same truth.</p>
+        <p><b>Result:</b> the team runs its daily reporting from one system instead of scattered spreadsheets — roughly 1–2 hours of manual work saved, with 3–4 people in the department using it every day.</p>
+        <div class="stack">Python · NiceGUI · Pandas · Data Pipelines</div>
+      </article>
+      <article class="proj reveal">
         <div class="tag">BI · Operations Analytics</div>
         <h3>Logistics KPI Dashboard</h3>
         <div class="metric">250K parcels/day under management</div>
@@ -418,7 +427,7 @@ footer .lede{color:rgba(244,241,230,.8)}
       </article>
       <article class="proj reveal" style="background:var(--ink);color:var(--cream)">
         <div class="tag" style="color:var(--orange)">This Site</div>
-        <h3>ken-zhenghang.github.io</h3>
+        <h3>ken-zhenghang.vercel.app</h3>
         <div class="metric">Vibe-coded, data-true</div>
         <p style="color:rgba(244,241,230,.85)"><b style="color:var(--cream)">Problem:</b> a one-page resume can't show how someone thinks. <b style="color:var(--cream)">Approach:</b> one honest page — real numbers, real scope, a bit of personality. <b style="color:var(--cream)">Result:</b> you're looking at it.</p>
         <div class="stack" style="color:rgba(244,241,230,.7)">HTML · CSS · JavaScript · GitHub Pages</div>
