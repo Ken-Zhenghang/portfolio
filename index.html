@@ -3,330 +3,544 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Zhenghang (Ken) Li — Program Manager & Data Analyst. KPI systems, reporting automation, and cross-functional programs at scale. M.S. Project Management, Northeastern.">
-<meta property="og:title" content="Zhenghang (Ken) Li — Program Management & Data Analytics">
-<meta property="og:description" content="250K parcels/day. Lowest cost per unit nationwide. Program management meets data analytics.">
-<meta property="og:type" content="website">
-<title>Zhenghang (Ken) Li — Program Management & Data Analytics</title>
+<title>Ken Li — Program Manager × Data Analyst</title>
+<meta name="description" content="Zhenghang (Ken) Li — program manager and data analyst in Chicago. Regional operations at ~250,000 parcels/day, KPI systems, SQL/Python, BI dashboards. Open to SF Bay Area and Los Angeles.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%23A8A488'/><circle cx='16' cy='16' r='7' fill='%23E86A2C'/></svg>">
 <style>
-:root{--bg:#070b14;--bg2:#0b1220;--text:#eef2f8;--muted:#9fb0c3;--accent:#4f8cff;--accent2:#22d3ee;--accent3:#a78bfa;--card:rgba(255,255,255,.045);--border:rgba(255,255,255,.10)}
+:root{
+  --olive:#A8A488; --olive-deep:#8B8B6E; --cream:#F4F1E6; --paper:#FBF9F2;
+  --ink:#1E1E1C; --ink-soft:#3C3C38; --orange:#E86A2C; --grass:#5B7A3A; --grass-deep:#42592A;
+  --line:rgba(30,30,28,.16); --radius:22px;
+}
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",sans-serif;background:var(--bg);color:var(--text);line-height:1.65;overflow-x:hidden}
-::selection{background:var(--accent);color:#fff}
-a{color:var(--accent2);text-decoration:none}
-#progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--accent),var(--accent2),var(--accent3));z-index:200;transition:width .1s linear}
-.aurora{position:fixed;inset:0;z-index:-2;overflow:hidden;background:radial-gradient(1000px 600px at 80% -10%,rgba(79,140,255,.22),transparent 60%),radial-gradient(800px 500px at 10% 10%,rgba(34,211,238,.14),transparent 60%),radial-gradient(900px 700px at 50% 110%,rgba(167,139,250,.16),transparent 60%),var(--bg)}
-.aurora::before,.aurora::after{content:"";position:absolute;width:55vmax;height:55vmax;border-radius:50%;filter:blur(90px);opacity:.5;animation:drift 22s ease-in-out infinite alternate}
-.aurora::before{background:radial-gradient(circle,rgba(79,140,255,.5),transparent 65%);top:-20vmax;right:-15vmax}
-.aurora::after{background:radial-gradient(circle,rgba(34,211,238,.4),transparent 65%);bottom:-25vmax;left:-15vmax;animation-delay:-11s}
-@keyframes drift{from{transform:translate(0,0) scale(1)}to{transform:translate(-6vmax,4vmax) scale(1.15)}}
-.grid-overlay{position:fixed;inset:0;z-index:-1;background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:56px 56px;mask-image:radial-gradient(ellipse 90% 60% at 50% 0%,#000 30%,transparent 75%)}
-nav{position:sticky;top:0;z-index:100;backdrop-filter:blur(14px);background:rgba(7,11,20,.62);border-bottom:1px solid var(--border)}
-.nav-in{max-width:1080px;margin:0 auto;padding:16px 28px;display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}
-.logo{font-weight:800;font-size:18px;letter-spacing:.2px}.logo span{background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
-nav .links a{color:var(--muted);margin-left:24px;font-size:14px;transition:color .25s}
-nav .links a:hover{color:var(--text)}
-.hero{max-width:920px;margin:0 auto;padding:110px 22px 70px;text-align:center}
-.eyebrow{display:inline-block;padding:6px 16px;border:1px solid var(--border);border-radius:999px;background:var(--card);font-size:13px;color:var(--muted);letter-spacing:.4px}
-.eyebrow i{display:inline-block;width:8px;height:8px;border-radius:50%;background:#34d399;margin-right:8px;animation:pulse 2s infinite}
-@keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(52,211,153,.55)}50%{box-shadow:0 0 0 7px rgba(52,211,153,0)}}
-.hero h1{font-size:clamp(38px,6.4vw,64px);line-height:1.08;letter-spacing:-1.2px;margin-top:26px;font-weight:850}
-.grad{background:linear-gradient(92deg,var(--accent),var(--accent2) 55%,var(--accent3));-webkit-background-clip:text;background-clip:text;color:transparent;background-size:200% 100%;animation:shine 6s ease-in-out infinite}
-@keyframes shine{0%,100%{background-position:0% 50%}50%{background-position:100% 50%}}
-.hero p{color:var(--muted);font-size:clamp(16px,2.2vw,19px);max-width:720px;margin:22px auto 0}
-.badges{margin-top:28px;display:flex;gap:9px;justify-content:center;flex-wrap:wrap}
-.badge{background:var(--card);border:1px solid var(--border);border-radius:999px;padding:7px 15px;font-size:13px;color:var(--muted);transition:.3s}
-.badge:hover{color:var(--text);border-color:rgba(79,140,255,.6);transform:translateY(-2px)}
-.cta{margin-top:34px;display:flex;gap:13px;justify-content:center;flex-wrap:wrap}
-.btn{padding:13px 26px;border-radius:12px;font-size:15px;font-weight:650;transition:.3s;display:inline-block}
-.btn.primary{background:linear-gradient(92deg,var(--accent),#2f6bff);color:#fff;box-shadow:0 10px 32px rgba(79,140,255,.38)}
-.btn.primary:hover{transform:translateY(-3px);box-shadow:0 16px 40px rgba(79,140,255,.5)}
-.btn.ghost{background:var(--card);border:1px solid var(--border);color:var(--text)}
-.btn.ghost:hover{transform:translateY(-3px);border-color:rgba(34,211,238,.55)}
-.scroll-hint{margin-top:64px;color:var(--muted);font-size:12px;letter-spacing:2.5px;text-transform:uppercase;animation:bob 2.4s ease-in-out infinite}
-@keyframes bob{0%,100%{transform:translateY(0);opacity:.65}50%{transform:translateY(7px);opacity:1}}
-.marquee{border-top:1px solid var(--border);border-bottom:1px solid var(--border);padding:16px 0;overflow:hidden;white-space:nowrap;background:rgba(255,255,255,.02)}
-.marquee .track{display:inline-block;animation:scroll 30s linear infinite;color:var(--muted);font-size:14px;letter-spacing:1.6px;text-transform:uppercase}
-.marquee:hover .track{animation-play-state:paused}
-@keyframes scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
-section{max-width:1020px;margin:0 auto;padding:86px 22px 10px}
-.kicker{text-align:center;color:var(--accent2);font-size:12px;font-weight:700;letter-spacing:3px;text-transform:uppercase}
-section h2{text-align:center;font-size:clamp(27px,4vw,36px);letter-spacing:-.6px;margin:10px 0 8px}
-.sub{text-align:center;color:var(--muted);font-size:15px;margin-bottom:40px}
-.reveal{opacity:0;transform:translateY(34px);transition:opacity .85s cubic-bezier(.2,.65,.25,1),transform .85s cubic-bezier(.2,.65,.25,1)}
+body{font-family:"Avenir Next","Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;background:var(--cream);color:var(--ink);line-height:1.6;overflow-x:hidden}
+::selection{background:var(--orange);color:#fff}
+a{color:inherit}
+img{max-width:100%;display:block}
+.wrap{max-width:1160px;margin:0 auto;padding:0 28px}
+section{position:relative;padding:110px 0}
+.corner{position:absolute;top:34px;font-size:11px;letter-spacing:.22em;text-transform:uppercase;font-weight:700;opacity:.75}
+.corner.l{left:28px}.corner.r{right:28px;text-align:right}
+.kicker{font-size:12px;letter-spacing:.26em;text-transform:uppercase;font-weight:800;color:var(--orange);margin-bottom:18px}
+h2{font-size:clamp(38px,5.4vw,64px);line-height:1.05;letter-spacing:-.02em;font-weight:800;margin-bottom:22px}
+.lede{font-size:clamp(17px,2vw,20px);color:var(--ink-soft);max-width:760px}
+.reveal{opacity:0;transform:translateY(34px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
 .reveal.in{opacity:1;transform:none}
-.metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(165px,1fr));gap:16px}
-.metric{background:var(--card);border:1px solid var(--border);border-radius:18px;padding:28px 18px;text-align:center;backdrop-filter:blur(8px);transition:.35s}
-.metric:hover{transform:translateY(-5px);border-color:rgba(79,140,255,.55);box-shadow:0 18px 38px rgba(0,0,0,.35)}
-.metric b{display:block;font-size:36px;font-weight:850;background:linear-gradient(92deg,#fff,var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
-.metric span{color:var(--muted);font-size:13px}
-.timeline{position:relative;max-width:820px;margin:0 auto;padding-left:34px}
-.timeline::before{content:"";position:absolute;left:9px;top:6px;bottom:6px;width:2px;background:linear-gradient(180deg,var(--accent),var(--accent2),var(--accent3));opacity:.55;border-radius:2px}
-.job{position:relative;margin-bottom:38px;background:var(--card);border:1px solid var(--border);border-radius:18px;padding:26px 28px;transition:.35s}
-.job:hover{border-color:rgba(79,140,255,.5);transform:translateX(4px)}
-.job::before{content:"";position:absolute;left:-33px;top:30px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:3px solid var(--accent2);box-shadow:0 0 16px rgba(34,211,238,.65)}
-.job h3{font-size:18px}.job .meta{color:var(--accent2);font-size:13px;margin:4px 0 12px;font-weight:600}
-.job ul{margin-left:18px;color:var(--muted);font-size:15px}
-.job li{margin:5px 0}.job li::marker{color:var(--accent)}
-.projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:20px}
-.card{position:relative;background:var(--card);border:1px solid var(--border);border-radius:20px;padding:28px;overflow:hidden;transition:transform .35s,border-color .35s,box-shadow .35s;transform-style:preserve-3d;will-change:transform}
-.card::before{content:"";position:absolute;inset:0;background:radial-gradient(420px circle at var(--mx,50%) var(--my,50%),rgba(79,140,255,.16),transparent 45%);opacity:0;transition:opacity .35s;pointer-events:none}
-.card:hover::before{opacity:1}
-.card:hover{border-color:rgba(79,140,255,.55);box-shadow:0 22px 44px rgba(0,0,0,.4)}
-.card .icon{font-size:30px;margin-bottom:14px}
-.card h3{font-size:17px;margin-bottom:9px}.card h3 a{color:var(--text)}.card h3 a:hover{color:var(--accent2)}
-.card p{color:var(--muted);font-size:14.5px;margin-bottom:16px}
-.tags{display:flex;gap:7px;flex-wrap:wrap}
-.tag{border:1px solid var(--border);border-radius:999px;padding:3px 11px;font-size:11.5px;color:var(--muted);background:rgba(255,255,255,.03)}
-.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(215px,1fr));gap:16px}
-.skill{background:var(--card);border:1px solid var(--border);border-radius:18px;padding:24px;transition:.35s}
-.skill:hover{transform:translateY(-4px);border-color:rgba(167,139,250,.55)}
-.skill h3{font-size:13px;letter-spacing:1.6px;text-transform:uppercase;color:var(--accent2);margin-bottom:14px}
-.skill li{list-style:none;color:var(--muted);font-size:14.5px;padding:4px 0}
-.skill li::before{content:"▹ ";color:var(--accent)}
-.looking{position:relative;border-radius:24px;padding:52px 34px;text-align:center;background:linear-gradient(135deg,rgba(79,140,255,.16),rgba(34,211,238,.08),rgba(167,139,250,.16));border:1px solid rgba(79,140,255,.35);overflow:hidden}
-.looking h2{margin-top:0}
-.looking p{color:#c6d4e4;max-width:700px;margin:14px auto 26px;font-size:16.5px}
-.contact{text-align:center;padding-bottom:80px}
-.contact .row{display:flex;justify-content:center;gap:18px;flex-wrap:wrap;margin-top:8px}
-.contact a.card-link{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:20px 30px;color:var(--text);transition:.3s;min-width:215px}
-.contact a.card-link:hover{transform:translateY(-4px);border-color:rgba(34,211,238,.55)}
-.contact .label{font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:2px;margin-bottom:5px}
-footer{text-align:center;padding:38px 20px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
-@media(max-width:640px){.hero{padding:74px 18px 54px}nav .links a{margin-left:15px}.timeline{padding-left:26px}.job{padding:22px}.job::before{left:-25px}}
+/* masthead */
+.masthead{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;justify-content:space-between;align-items:flex-start;padding:20px 28px;pointer-events:none}
+.masthead .brand{pointer-events:auto;background:var(--paper);border:1.5px solid var(--ink);border-radius:14px;padding:10px 16px;box-shadow:4px 4px 0 var(--ink)}
+.masthead .brand b{font-size:17px;letter-spacing:.02em;display:block;line-height:1.2}
+.masthead .brand span{font-size:11px;letter-spacing:.18em;text-transform:uppercase;opacity:.7;font-weight:700}
+.masthead nav{pointer-events:auto;display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end}
+.masthead nav a{text-decoration:none;font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;background:rgba(251,249,242,.9);border:1.5px solid var(--ink);border-radius:999px;padding:8px 14px;transition:.25s}
+.masthead nav a:hover{background:var(--ink);color:var(--cream)}
+/* hero */
+.hero{background:var(--olive);min-height:100svh;display:flex;align-items:center;padding:150px 0 90px;overflow:hidden}
+.hero .grid{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center;width:100%}
+.hero h1{font-size:clamp(52px,8.5vw,108px);line-height:.98;letter-spacing:-.03em;font-weight:850}
+.hero h1 .thin{display:block;font-weight:300}
+.hero h1 .dot{color:var(--orange)}
+.hero .role{margin-top:26px;font-size:clamp(18px,2.4vw,24px);font-weight:650;max-width:560px}
+.hero .sub{margin-top:14px;color:var(--ink-soft);max-width:540px;font-size:16.5px}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:34px}
+.btn{display:inline-block;text-decoration:none;font-weight:750;font-size:15px;border:2px solid var(--ink);border-radius:999px;padding:13px 24px;background:var(--ink);color:var(--cream);box-shadow:4px 4px 0 rgba(30,30,28,.35);transition:.25s}
+.btn:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 rgba(30,30,28,.35)}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn.orange{background:var(--orange);color:#fff}
+.hero-figure{position:relative;justify-self:center;width:min(430px,88vw)}
+.hero-figure .frame{border:2.5px solid var(--ink);border-radius:34px;overflow:hidden;box-shadow:12px 12px 0 rgba(30,30,28,.28);animation:floaty 6s ease-in-out infinite;background:var(--olive)}
+@keyframes floaty{0%,100%{transform:translateY(0) rotate(-.6deg)}50%{transform:translateY(-14px) rotate(.6deg)}}
+.sticker{position:absolute;font-weight:800;font-size:13px;border:2px solid var(--ink);border-radius:999px;padding:7px 14px;box-shadow:3px 3px 0 var(--ink);white-space:nowrap;z-index:2}
+.sticker.s1{top:6%;left:-9%;background:var(--paper);transform:rotate(-7deg)}
+.sticker.s2{bottom:16%;right:-8%;background:var(--orange);color:#fff;transform:rotate(5deg)}
+.sticker.s3{bottom:-4%;left:4%;background:#FFE9B8;transform:rotate(-3deg)}
+.scroll-hint{position:absolute;bottom:26px;left:50%;transform:translateX(-50%);font-size:11px;letter-spacing:.3em;text-transform:uppercase;font-weight:700;opacity:.7}
+/* numbers */
+.numbers{background:var(--ink);color:var(--cream);padding:84px 0}
+.numbers .corner{color:var(--cream)}
+.num-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:36px 28px;margin-top:10px}
+.num b{font-size:clamp(36px,4.6vw,56px);font-weight:850;letter-spacing:-.02em;display:block;line-height:1}
+.num b em{font-style:normal;color:var(--orange)}
+.num span{display:block;margin-top:10px;font-size:14px;opacity:.78;max-width:230px}
+/* timeline */
+.timeline{background:var(--cream)}
+.tl{margin-top:54px;border-top:2px solid var(--ink)}
+.tl-row{display:grid;grid-template-columns:170px 1fr auto;gap:26px;align-items:baseline;padding:26px 6px;border-bottom:1.5px solid var(--line);transition:.25s}
+.tl-row:hover{background:var(--paper);padding-left:16px}
+.tl-row .when{font-weight:800;letter-spacing:.06em;font-size:14px}
+.tl-row .what b{font-size:21px;display:block}
+.tl-row .what span{color:var(--ink-soft);font-size:15px}
+.tl-row .where{font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-weight:700;opacity:.65;text-align:right}
+/* roles */
+.roles{background:var(--paper)}
+.role-card{border:2px solid var(--ink);border-radius:var(--radius);background:#fff;padding:44px;margin-top:36px;box-shadow:8px 8px 0 rgba(30,30,28,.14)}
+.role-card:first-of-type{margin-top:52px}
+.role-head{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:flex-start;border-bottom:1.5px dashed var(--line);padding-bottom:22px;margin-bottom:26px}
+.role-head h3{font-size:clamp(26px,3.4vw,38px);letter-spacing:-.015em;line-height:1.12}
+.role-head .org{color:var(--orange);font-weight:800;letter-spacing:.14em;text-transform:uppercase;font-size:13px;margin-bottom:8px}
+.role-meta{text-align:right;font-size:14px;font-weight:700}
+.role-meta span{display:block;opacity:.65;font-weight:600}
+.role-cols{display:grid;grid-template-columns:1fr 1fr;gap:30px 44px}
+.role-cols h4{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--olive-deep);margin-bottom:12px}
+.role-cols ul{list-style:none}
+.role-cols li{padding-left:20px;position:relative;margin-bottom:11px;font-size:15.5px;color:var(--ink-soft)}
+.role-cols li::before{content:"";position:absolute;left:0;top:10px;width:8px;height:8px;border-radius:50%;background:var(--orange)}
+.role-cols li b{color:var(--ink)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
+.chip{font-size:12.5px;font-weight:700;border:1.5px solid var(--ink);border-radius:999px;padding:5px 12px;background:var(--cream)}
+.chip.hot{background:var(--ink);color:var(--cream)}
+/* projects */
+.projects{background:var(--olive)}
+.proj-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:26px;margin-top:52px}
+.proj{background:var(--paper);border:2px solid var(--ink);border-radius:var(--radius);padding:34px;box-shadow:7px 7px 0 rgba(30,30,28,.25);transition:.3s}
+.proj:hover{transform:translateY(-6px) rotate(-.4deg)}
+.proj .tag{font-size:11px;letter-spacing:.22em;text-transform:uppercase;font-weight:800;color:var(--orange)}
+.proj h3{font-size:26px;margin:10px 0 6px;letter-spacing:-.01em}
+.proj .metric{font-weight:850;font-size:17px;margin-bottom:16px}
+.proj p{font-size:15px;color:var(--ink-soft);margin-bottom:10px}
+.proj p b{color:var(--ink)}
+.proj .stack{margin-top:16px;font-size:12.5px;font-weight:700;letter-spacing:.04em;opacity:.75}
+/* skills */
+.skills{background:var(--cream)}
+.skill-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:52px}
+.skill{border-top:3px solid var(--ink);padding-top:24px}
+.skill h3{font-size:22px;margin-bottom:14px}
+.skill .items{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.skill .proof{font-size:14.5px;color:var(--ink-soft);border-left:3px solid var(--orange);padding-left:14px}
+/* personal / grass */
+.personal{background:linear-gradient(180deg,var(--grass) 0%,var(--grass-deep) 100%);color:#F2F5E4;overflow:hidden}
+.personal .corner{color:#F2F5E4}
+.personal .lede{color:rgba(242,245,228,.85)}
+.route{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:44px 0 14px}
+.stop{background:var(--paper);color:var(--ink);border:2px solid var(--ink);border-radius:999px;padding:9px 18px;font-weight:800;font-size:15px;box-shadow:3px 3px 0 rgba(0,0,0,.35)}
+.stop.home{background:var(--orange);color:#fff}
+.route .arrow{font-weight:900;opacity:.8}
+.personal-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:40px}
+.p-card{background:rgba(251,249,242,.97);color:var(--ink);border:2px solid var(--ink);border-radius:var(--radius);padding:34px;box-shadow:8px 8px 0 rgba(0,0,0,.3)}
+.p-card .emoji{font-size:34px;display:block;margin-bottom:14px}
+.p-card h3{font-size:24px;margin-bottom:12px}
+.p-card p{font-size:15.5px;color:var(--ink-soft);margin-bottom:10px}
+.p-card p b{color:var(--ink)}
+/* looking + contact */
+.looking{background:var(--paper)}
+.look-grid{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:48px}
+.look{border:2px dashed var(--ink);border-radius:var(--radius);padding:36px}
+.look .city{font-size:13px;letter-spacing:.24em;text-transform:uppercase;font-weight:800;color:var(--orange)}
+.look h3{font-size:28px;margin:10px 0}
+.look p{color:var(--ink-soft);font-size:15.5px}
+.edu{margin-top:44px;font-size:15px;color:var(--ink-soft);border-top:1.5px solid var(--line);padding-top:24px}
+.edu b{color:var(--ink)}
+footer{background:var(--ink);color:var(--cream);padding:100px 0 46px;position:relative}
+footer h2{color:var(--cream)}
+footer .lede{color:rgba(244,241,230,.8)}
+.contact-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:36px}
+.contact-row a{text-decoration:none;border:2px solid var(--cream);border-radius:999px;padding:12px 22px;font-weight:750;transition:.25s}
+.contact-row a:hover{background:var(--orange);border-color:var(--orange);color:#fff}
+.foot-meta{display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px;margin-top:76px;padding-top:26px;border-top:1px solid rgba(244,241,230,.25);font-size:13px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;opacity:.85}
+@media(max-width:900px){
+  section{padding:80px 0}
+  .hero .grid{grid-template-columns:1fr;gap:56px}
+  .hero{padding-top:140px}
+  .num-grid{grid-template-columns:repeat(2,1fr)}
+  .role-cols,.proj-grid,.skill-grid,.personal-grid,.look-grid{grid-template-columns:1fr}
+  .role-card{padding:30px 24px}
+  .tl-row{grid-template-columns:1fr;gap:6px}
+  .tl-row .where{text-align:left}
+  .masthead nav{display:none}
+  .sticker.s1{left:0}.sticker.s2{right:0}
+  .corner{display:none}
+}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
 </style>
 </head>
 <body>
-<div id="progress"></div>
-<div class="aurora"></div><div class="grid-overlay"></div>
 
-<nav><div class="nav-in">
-  <div class="logo">Zhenghang <span>Li</span></div>
-  <div class="links"><a href="#impact">Impact</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div>
-</div></nav>
-
-<header class="hero">
-  <span class="eyebrow reveal in"><i></i>Open to program &amp; data roles — SF Bay Area / Los Angeles</span>
-  <h1>Program Management<br>meets <span class="grad">Data Analytics</span></h1>
-  <p>I'm Ken Li. I run a regional operations program handling ~250,000 parcels a day — and I build the KPI systems, dashboards, and automation that make decisions at that scale possible. M.S. in Project Management, Northeastern University.</p>
-  <div class="badges">
-    <span class="badge">📍 Chicago → SF Bay Area / LA</span>
-    <span class="badge">📊 SQL · Python · Tableau · Power BI</span>
-    <span class="badge">📋 Program &amp; Project Management</span>
-    <span class="badge">🌐 English / Mandarin</span>
-  </div>
-  <div class="cta">
-    <a class="btn primary" href="resume-program-data.html">Resume — Program / Data</a>
-    <a class="btn ghost" href="resume-logistics-operations.html">Resume — Logistics Ops</a>
-    <a class="btn ghost" href="3d/">✨ 3D Interactive Resume</a>
-    <a class="btn ghost" href="https://github.com/Ken-Zhenghang">GitHub ↗</a>
-  </div>
-  <div class="scroll-hint">Scroll</div>
+<header class="masthead">
+  <div class="brand"><b>Ken Li</b><span>Program × Data</span></div>
+  <nav>
+    <a href="#work">Work</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#life">Off the clock</a><a href="#contact">Contact</a>
+  </nav>
 </header>
 
-<div class="marquee"><div class="track" id="marquee-track"></div></div>
-
-<section id="impact">
-  <div class="kicker reveal">Impact</div>
-  <h2 class="reveal">Numbers that ship</h2>
-  <p class="sub reveal">Regional Pickup Supervisor, Great Lakes Region at Gofo — plus analytics work since 2023</p>
-  <div class="metrics">
-    <div class="metric reveal"><b><span class="count" data-target="250">0</span>K</b><span>parcels/day pickup volume</span></div>
-    <div class="metric reveal"><b>#1</b><span>lowest cost per unit nationwide</span></div>
-    <div class="metric reveal"><b><span class="count" data-target="15">0</span>+</b><span>regional markets expanded into</span></div>
-    <div class="metric reveal"><b><span class="count" data-target="35">0</span>%+</b><span>addressable customer base growth</span></div>
-    <div class="metric reveal"><b><span class="count" data-target="3000">0</span>+</b><span>documents automated (NLP pipelines)</span></div>
-    <div class="metric reveal"><b><span class="count" data-target="60">0</span>%</b><span>manual review time eliminated</span></div>
+<!-- HERO -->
+<section class="hero" id="top">
+  <div class="corner l">Zhenghang Li · Chicago, IL</div>
+  <div class="corner r">Open to SF Bay Area / Los Angeles</div>
+  <div class="wrap grid">
+    <div>
+      <p class="kicker">Program Manager × Data Analyst</p>
+      <h1><span class="thin">Hi, I'm</span>Ken Li<span class="dot">.</span></h1>
+      <p class="role">I run complex operations — and build the data systems that tell you whether they're working.</p>
+      <p class="sub">Since 2023 I've built KPI systems, reporting automation, and cross-functional programs across logistics operations and consulting. Right now I lead regional pickup operations handling about <b>250,000 parcels a day</b> — with the lowest cost per unit nationwide.</p>
+      <div class="cta">
+        <a class="btn" href="resume-program-data.html">Resume — Program &amp; Data</a>
+        <a class="btn ghost" href="resume-logistics-operations.html">Resume — Logistics Ops</a>
+        <a class="btn orange" href="#contact">Get in touch</a>
+      </div>
+    </div>
+    <figure class="hero-figure">
+      <span class="sticker s1">🏈 ex–wide receiver</span>
+      <span class="sticker s2">250K parcels / day</span>
+      <span class="sticker s3">✈️ 7 countries &amp; counting</span>
+      <div class="frame"><img src="data:image/webp;base64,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" alt="3D character of Ken Li holding a football, thinking pose, on an olive background" width="900" height="900"></div>
+    </figure>
   </div>
+  <div class="scroll-hint">Scroll ↓</div>
 </section>
 
-<section id="experience">
-  <div class="kicker reveal">Experience</div>
-  <h2 class="reveal">Operations leadership,<br>grounded in analytics</h2>
-  <p class="sub reveal">Four roles, one thread: turning operational data into decisions</p>
-  <div class="timeline">
-    <div class="job reveal">
-      <h3>Gofo — Regional Pickup Supervisor, Great Lakes Region</h3>
-      <div class="meta">Chicago, IL · May 2026 – Present</div>
-      <ul>
-        <li>Lead a regional operations program handling ~250,000 parcels/day with a team of 8 and ~30 frontline staff across Chicago and Cincinnati markets.</li>
-        <li>Own capacity and cost planning across regions, matching resources to demand, constraints, and service-level targets; achieved the lowest cost per unit nationwide.</li>
-        <li>Use SQL and Python to deduplicate customer address data and segment customers by order volume, guiding expansion to 15+ regional markets.</li>
-        <li>Built Python reporting workflows and dashboards for volume trends, SLA performance (first-scan induction rate), and week-over-week KPI reviews.</li>
-        <li>Segment customers and flag high-risk churn accounts for retention follow-up; drive root-cause analysis from KPI data.</li>
-      </ul>
-    </div>
-    <div class="job reveal">
-      <h3>YangTze River Consulting — Data Analyst</h3>
-      <div class="meta">Sep 2024 – Apr 2026</div>
-      <ul>
-        <li>Built document-query and resume-parsing automation (Flask, LangChain, spaCy, vector storage) for cross-functional consulting teams.</li>
-        <li>Processed 3,000+ unstructured documents through automated pipelines, cutting manual review time by 60% and improving extraction accuracy by 25%.</li>
-      </ul>
-    </div>
-    <div class="job reveal">
-      <h3>Clinpharma Consulting Global Group — Data Analyst</h3>
-      <div class="meta">May 2023 – Aug 2024</div>
-      <ul>
-        <li>Developed predictive and retention models on transactional and user-behavior data for distribution planning and churn analysis.</li>
-        <li>Delivered business analysis and visualization in Python and Tableau to support marketing decisions.</li>
-      </ul>
-    </div>
-    <div class="job reveal">
-      <h3>Global Technology Specialists Partners — Data Analyst &amp; Project Manager</h3>
-      <div class="meta">Jan 2023 – Apr 2023</div>
-      <ul>
-        <li>Managed end-to-end project lifecycle — requirements, sprint planning, risk tracking, stakeholder communication — delivering on time across a 4-month timeline.</li>
-        <li>Forecast product demand from user behavior and sales data to support supplier planning.</li>
-      </ul>
+<!-- NUMBERS -->
+<section class="numbers">
+  <div class="corner l">01 · The scoreboard</div>
+  <div class="corner r">Verified numbers only</div>
+  <div class="wrap">
+    <div class="num-grid">
+      <div class="num reveal"><b><span data-count="250000">0</span></b><span>parcels picked up per day across Chicago &amp; Cincinnati</span></div>
+      <div class="num reveal"><b>#<em>1</em></b><span>lowest cost per unit nationwide — figures stay confidential</span></div>
+      <div class="num reveal"><b><span data-count="15">0</span>+</b><span>regional markets expanded into, customer base up 35%+</span></div>
+      <div class="num reveal"><b><span data-count="3000">0</span>+</b><span>documents automated; manual review time cut by 60%</span></div>
+      <div class="num reveal"><b>8<em>+</em>30</b><span>team of 8 plus ~30 frontline staff led day to day</span></div>
+      <div class="num reveal"><b>+<span data-count="25">0</span>%</b><span>extraction accuracy from custom NER and labeled data</span></div>
+      <div class="num reveal"><b>0.85</b><span>XGBoost AUC on a 7,043-record churn model, SHAP-explained</span></div>
+      <div class="num reveal"><b>2</b><span>languages at work — Mandarin native, English professional</span></div>
     </div>
   </div>
 </section>
 
-<section id="projects">
-  <div class="kicker reveal">Projects</div>
-  <h2 class="reveal">Selected work</h2>
-  <p class="sub reveal">Analytics, automation, and applied AI — code on GitHub</p>
-  <div class="projects">
-    <div class="card reveal"><div class="icon">📈</div>
-      <h3>Logistics KPI Dashboard</h3>
-      <p>Tableau &amp; Power BI dashboards for regional logistics operations: pickup performance, cost trends, driver utilization, and SLA compliance, fed by SQL pipelines and used in weekly KPI reviews.</p>
-      <div class="tags"><span class="tag">Tableau</span><span class="tag">Power BI</span><span class="tag">SQL</span><span class="tag">KPI Reporting</span></div>
-    </div>
-    <div class="card reveal"><div class="icon">🔍</div>
-      <h3><a href="https://github.com/Ken-Zhenghang/customer-churn-analysis">Customer Churn Analysis ↗</a></h3>
-      <p>End-to-end churn modeling on 7,043 telecom records: EDA, feature engineering, XGBoost / LightGBM (best AUC 0.85), SHAP interpretability, and retention recommendations.</p>
-      <div class="tags"><span class="tag">Python</span><span class="tag">XGBoost</span><span class="tag">SHAP</span><span class="tag">Scikit-learn</span></div>
-    </div>
-    <div class="card reveal"><div class="icon">📝</div>
-      <h3><a href="https://github.com/Ken-Zhenghang/resume-parser">Resume Parser ↗</a></h3>
-      <p>Flask API that parses PDF/DOCX resumes into structured data with LangChain and LLM extraction, Pydantic validation, AWS S3 storage, API-key auth, and Docker deployment.</p>
-      <div class="tags"><span class="tag">Flask</span><span class="tag">LangChain</span><span class="tag">AWS S3</span><span class="tag">Docker</span></div>
-    </div>
-    <div class="card reveal"><div class="icon">📊</div>
-      <h3><a href="https://github.com/Ken-Zhenghang/daily-push">Daily Push — Job Tracker ↗</a></h3>
-      <p>Automated multi-source job scraper with Telegram alerts for analyst roles in SF, LA, and San Jose, pulling from Greenhouse, Lever, Ashby, LinkedIn, and Indeed on a GitHub Actions schedule.</p>
-      <div class="tags"><span class="tag">JavaScript</span><span class="tag">GitHub Actions</span><span class="tag">Automation</span></div>
-    </div>
-    <div class="card reveal"><div class="icon">💬</div>
-      <h3><a href="https://github.com/Ken-Zhenghang/flower-chatbot">Flower Chatbot ↗</a></h3>
-      <p>LangGraph ReAct agent combining document retrieval with SQL inventory queries, conversational memory, and intelligent routing between knowledge sources.</p>
-      <div class="tags"><span class="tag">LangGraph</span><span class="tag">Qdrant</span><span class="tag">SQLite</span><span class="tag">Flask</span></div>
+<!-- TIMELINE -->
+<section class="timeline">
+  <div class="corner l">02 · Timeline</div>
+  <div class="corner r">2023 → 2026</div>
+  <div class="wrap">
+    <p class="kicker reveal">The road so far</p>
+    <h2 class="reveal">Four roles,<br>one through-line.</h2>
+    <p class="lede reveal">Every stop added a layer: project delivery first, then predictive modeling, then automation, now operations at scale. The constant is turning messy operational reality into systems a team can run on.</p>
+    <div class="tl">
+      <div class="tl-row reveal"><div class="when">2026 — Now</div><div class="what"><b>Regional Pickup Supervisor, Great Lakes</b><span>Gofo — capacity &amp; cost planning, KPI systems, two-city operations</span></div><div class="where">Chicago · Cincinnati</div></div>
+      <div class="tl-row reveal"><div class="when">2024 — 2026</div><div class="what"><b>Data Analyst</b><span>YangTze River Consulting — document &amp; resume-parsing automation</span></div><div class="where">Consulting</div></div>
+      <div class="tl-row reveal"><div class="when">2023 — 2024</div><div class="what"><b>Data Analyst</b><span>Clinpharma Consulting — predictive &amp; retention modeling</span></div><div class="where">Consulting</div></div>
+      <div class="tl-row reveal"><div class="when">2023</div><div class="what"><b>Data Analyst &amp; Project Manager</b><span>Global Technology Specialists Partners — robotics startup delivery</span></div><div class="where">Startup</div></div>
     </div>
   </div>
 </section>
 
-<section id="skills">
-  <div class="kicker reveal">Skills</div>
-  <h2 class="reveal">What I bring to the team</h2>
-  <p class="sub reveal">Analytics depth, program discipline, automation instinct</p>
-  <div class="skills">
-    <div class="skill reveal"><h3>Analytics &amp; BI</h3><ul><li>Python</li><li>SQL</li><li>Tableau</li><li>Power BI</li><li>Excel</li><li>Pandas</li></ul></div>
-    <div class="skill reveal"><h3>Program &amp; Operations</h3><ul><li>Program / Project Management</li><li>Capacity Planning</li><li>Forecasting</li><li>KPI Reporting</li><li>Stakeholder Management</li><li>Agile / Scrum · Jira</li></ul></div>
-    <div class="skill reveal"><h3>Automation &amp; AI</h3><ul><li>LangChain / LangGraph</li><li>Flask</li><li>spaCy / NLP</li><li>GitHub Actions</li><li>Docker</li></ul></div>
-    <div class="skill reveal"><h3>Databases</h3><ul><li>MySQL</li><li>Microsoft SQL Server</li><li>MongoDB</li><li>SQLite</li></ul></div>
+<!-- ROLES IN DETAIL -->
+<section class="roles" id="work">
+  <div class="corner l">03 · Experience in detail</div>
+  <div class="corner r">Scope · Ownership · Tools · Results</div>
+  <div class="wrap">
+    <p class="kicker reveal">What I actually do</p>
+    <h2 class="reveal">Not titles.<br>The work itself.</h2>
+
+    <article class="role-card reveal">
+      <div class="role-head">
+        <div><div class="org">Gofo</div><h3>Regional Pickup Supervisor,<br>Great Lakes Region</h3></div>
+        <div class="role-meta">May 2026 — Present<span>Chicago &amp; Cincinnati</span></div>
+      </div>
+      <div class="role-cols">
+        <div>
+          <h4>The operation I run</h4>
+          <ul>
+            <li><b>~250,000 parcels/day</b> of pickup volume across the Chicago hub and Cincinnati market, with a team of <b>8</b> and <b>~30 frontline staff</b>.</li>
+            <li><b>Daily operations, no gaps:</b> my first job every day is making sure pickup runs — volume covered, routes staffed, exceptions handled before they become missed pickups.</li>
+            <li><b>Tuesday team meeting:</b> weekly KPI review with the team — volume, cost, service levels, root causes, corrective actions for the week ahead.</li>
+            <li><b>Overseas-warehouse coordination</b> on three channels: phone, Feishu, and in-person visits — because some problems only get solved face to face at the dock.</li>
+          </ul>
+          <h4 style="margin-top:26px">Capacity &amp; cost planning</h4>
+          <ul>
+            <li>Match people and vehicles to demand, weight limits, and warehouse volume — fleet spans <b>16-ft, 26-ft, and 53-ft trucks</b>, assigned by region and load profile.</li>
+            <li>Staff for the real demand curve, not the peak and not the average: peak-staffing explodes cost, average-staffing breaks service levels.</li>
+            <li>Result: <b>lowest cost per unit nationwide</b> while holding service levels at scale.</li>
+          </ul>
+        </div>
+        <div>
+          <h4>Data systems I built</h4>
+          <ul>
+            <li><b>First-scan (induction) rate monitoring</b> — time from pickup handover to the first tracking event — tracked against customer and overseas-warehouse SLAs, with root-cause follow-up when it slips.</li>
+            <li><b>SQL + Python customer work:</b> deduplicated customer address data, segmented customers by order volume into four groups, flagged high-risk churn accounts for retention follow-up.</li>
+            <li><b>Weekly analysis</b> of volume, channel mix, and trends feeding capacity decisions and market expansion — out to <b>15+ regional markets</b>, customer base up <b>35%+</b>.</li>
+            <li><b>Python reporting workflows + Tableau / Power BI dashboards</b> for volume trends, SLA performance, and week-over-week KPI reviews, so leadership sees problems while there's still time to act.</li>
+          </ul>
+          <h4 style="margin-top:26px">How I lead it</h4>
+          <ul>
+            <li>Clear roles, one scoreboard, fast adjustments — the same playbook mindset I bring from the football field (more on that below).</li>
+            <li>Bilingual coordination across frontline teams, customers, and overseas warehouses in Mandarin and English.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="chips"><span class="chip hot">250K/day</span><span class="chip">Capacity planning</span><span class="chip">SQL · Python</span><span class="chip">Tableau · Power BI</span><span class="chip">SLA / first-scan rate</span><span class="chip">Team of 8 + ~30</span></div>
+    </article>
+
+    <article class="role-card reveal">
+      <div class="role-head">
+        <div><div class="org">YangTze River Consulting</div><h3>Data Analyst —<br>Automation</h3></div>
+        <div class="role-meta">Sep 2024 — Apr 2026<span>Consulting teams</span></div>
+      </div>
+      <div class="role-cols">
+        <div>
+          <h4>What I built</h4>
+          <ul>
+            <li><b>Document-query and resume-parsing automation</b> that turns unstructured files into structured, searchable information for cross-functional consulting teams.</li>
+            <li>Pipeline stack: <b>Flask</b> services, <b>LangChain</b> LLM extraction, <b>spaCy</b> NLP, and vector storage for retrieval.</li>
+          </ul>
+        </div>
+        <div>
+          <h4>Results</h4>
+          <ul>
+            <li><b>3,000+ unstructured documents</b> processed through automated pipelines.</li>
+            <li><b>Manual review time cut by 60%</b> — analysts review exceptions instead of reading everything.</li>
+            <li><b>Extraction accuracy up 25%</b> through custom NER configuration and domain-specific labeled data.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="chips"><span class="chip hot">-60% review time</span><span class="chip">Flask</span><span class="chip">LangChain</span><span class="chip">spaCy / NER</span><span class="chip">Vector storage</span></div>
+    </article>
+
+    <article class="role-card reveal">
+      <div class="role-head">
+        <div><div class="org">Clinpharma Consulting</div><h3>Data Analyst —<br>Predictive Modeling</h3></div>
+        <div class="role-meta">May 2023 — Aug 2024<span>Distribution &amp; marketing</span></div>
+      </div>
+      <div class="role-cols">
+        <div>
+          <h4>What I modeled</h4>
+          <ul>
+            <li><b>Predictive and retention models</b> on transactional and user-behavior data, supporting distribution planning, churn analysis, and retention strategy.</li>
+            <li>The question behind the models: who is likely to leave, where is demand shifting, and what should the business do before it shows up in revenue?</li>
+          </ul>
+        </div>
+        <div>
+          <h4>How it was used</h4>
+          <ul>
+            <li><b>Python + Tableau</b> analysis of regional and behavioral trends, translated into visuals decision-makers actually read.</li>
+            <li>Findings fed marketing decisions — segmentation first, spend second.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="chips"><span class="chip hot">Retention modeling</span><span class="chip">Python</span><span class="chip">Tableau</span><span class="chip">Churn analysis</span></div>
+    </article>
+
+    <article class="role-card reveal">
+      <div class="role-head">
+        <div><div class="org">Global Technology Specialists Partners</div><h3>Data Analyst &amp;<br>Project Manager</h3></div>
+        <div class="role-meta">Jan — Apr 2023<span>Robotics startup engagement</span></div>
+      </div>
+      <div class="role-cols">
+        <div>
+          <h4>Delivery ownership</h4>
+          <ul>
+            <li>Ran the <b>end-to-end project lifecycle</b> for an early-stage robotics startup: requirements gathering, sprint planning, risk tracking, weekly stakeholder communication.</li>
+            <li>Milestones delivered <b>on time across a 4-month timeline</b> — my first proof that a clear plan plus a weekly scoreboard beats heroics.</li>
+          </ul>
+        </div>
+        <div>
+          <h4>Analysis side</h4>
+          <ul>
+            <li>Analyzed user behavior and sales data to <b>forecast product demand</b> and support supplier planning.</li>
+            <li>Where the program-management and data-analysis halves of my career first met — they've been one job ever since.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="chips"><span class="chip hot">On-time delivery</span><span class="chip">Agile / Scrum</span><span class="chip">Risk tracking</span><span class="chip">Demand forecasting</span></div>
+    </article>
   </div>
 </section>
 
-
-<section id="beyond">
-  <div class="kicker reveal">Beyond Work</div>
-  <h2 class="reveal">🏈 Playbook mindset, on and off the field</h2>
-  <p class="sub reveal">Flag football is my reset button — and honestly, my management training ground</p>
-  <div class="projects">
-    <div class="card reveal"><div class="icon">🏈</div>
-      <h3>Flag Football</h3>
-      <p>Weekends you'll find me on the field. Reading a defense, calling adjustments at the line, and trusting every teammate to run their route — it's the same muscle I use running cross-functional programs: clear roles, fast reads, no hero ball.</p>
-      <div class="tags"><span class="tag">Teamwork</span><span class="tag">Strategy</span><span class="tag">Chicago</span></div>
+<!-- PROJECTS -->
+<section class="projects" id="projects">
+  <div class="corner l">04 · Selected projects</div>
+  <div class="corner r">Problem · Approach · Result</div>
+  <div class="wrap">
+    <p class="kicker reveal" style="color:var(--ink)">Built, shipped, used</p>
+    <h2 class="reveal">Projects with<br>a job to do.</h2>
+    <div class="proj-grid">
+      <article class="proj reveal">
+        <div class="tag">BI · Operations Analytics</div>
+        <h3>Logistics KPI Dashboard</h3>
+        <div class="metric">250K parcels/day under management</div>
+        <p><b>Problem:</b> a regional operation needs one scoreboard — volume, cost, SLA, utilization — not five spreadsheets arguing with each other.</p>
+        <p><b>Approach:</b> SQL pipelines feeding Tableau and Power BI views: pickup performance, cost trends, driver utilization, first-scan SLA.</p>
+        <p><b>Result:</b> the Tuesday KPI review runs off these dashboards; capacity decisions across 15+ markets trace back to them.</p>
+        <div class="stack">Tableau · Power BI · SQL · Python</div>
+      </article>
+      <article class="proj reveal">
+        <div class="tag">Machine Learning</div>
+        <h3>Customer Churn Analysis</h3>
+        <div class="metric">XGBoost AUC 0.85 · SHAP-explained</div>
+        <p><b>Problem:</b> churn drivers hide inside 21 customer features across 7,043 records — which ones actually matter?</p>
+        <p><b>Approach:</b> EDA, feature engineering, model comparison (Logistic Regression, Random Forest, XGBoost, LightGBM), SHAP for interpretability.</p>
+        <p><b>Result:</b> AUC 0.85 with named retention levers, not just a score. Open source on GitHub.</p>
+        <div class="stack">Python · XGBoost · SHAP · Pandas</div>
+      </article>
+      <article class="proj reveal">
+        <div class="tag">Applied AI · NLP</div>
+        <h3>Resume Parser API</h3>
+        <div class="metric">3,000+ documents · accuracy +25%</div>
+        <p><b>Problem:</b> manual resume screening doesn't scale, and unstructured PDFs resist every spreadsheet.</p>
+        <p><b>Approach:</b> Flask REST API with LLM structured extraction (LangChain), Pydantic validation, AWS S3 storage, Docker deployment.</p>
+        <p><b>Result:</b> manual review time cut 60% across consulting workflows; extraction accuracy up 25% with custom NER.</p>
+        <div class="stack">Flask · LangChain · spaCy · AWS S3 · Docker</div>
+      </article>
+      <article class="proj reveal">
+        <div class="tag">Automation</div>
+        <h3>Daily Push — Job Tracker</h3>
+        <div class="metric">5 sources · runs itself daily</div>
+        <p><b>Problem:</b> checking five job boards every day is a manual chore that eats the morning.</p>
+        <p><b>Approach:</b> scrapers across Greenhouse, Lever, Ashby, LinkedIn, and Indeed, with deduplication, scheduled GitHub Actions, and Telegram delivery.</p>
+        <p><b>Result:</b> a personal job radar that pushes fresh matches daily — automation applied to my own career, not just clients'.</p>
+        <div class="stack">Python · GitHub Actions · Telegram API</div>
+      </article>
+      <article class="proj reveal">
+        <div class="tag">Side Build</div>
+        <h3>Flower Chatbot</h3>
+        <div class="metric">Conversational UI experiment</div>
+        <p>A small chatbot build exploring natural conversation flow and recommendation logic — the kind of weekend project that keeps the product instincts sharp.</p>
+        <div class="stack">Python · Chat UI</div>
+      </article>
+      <article class="proj reveal" style="background:var(--ink);color:var(--cream)">
+        <div class="tag" style="color:var(--orange)">This Site</div>
+        <h3>ken-zhenghang.github.io</h3>
+        <div class="metric">Vibe-coded, data-true</div>
+        <p style="color:rgba(244,241,230,.85)"><b style="color:var(--cream)">Problem:</b> a one-page resume can't show how someone thinks. <b style="color:var(--cream)">Approach:</b> one honest page — real numbers, real scope, a bit of personality. <b style="color:var(--cream)">Result:</b> you're looking at it.</p>
+        <div class="stack" style="color:rgba(244,241,230,.7)">HTML · CSS · JavaScript · GitHub Pages</div>
+      </article>
     </div>
-    <div class="card reveal"><div class="icon">📋</div>
-      <h3>Program Management</h3>
-      <p>Every program is a season: define the game plan, staff the roster, track the scoreboard weekly, and adjust when the field changes. M.S. in Project Management, and a track record of shipping cross-functional programs on schedule.</p>
-      <div class="tags"><span class="tag">Roadmaps</span><span class="tag">Stakeholders</span><span class="tag">Risk Management</span></div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section class="skills" id="skills">
+  <div class="corner l">05 · Capabilities</div>
+  <div class="corner r">Every skill has a receipt</div>
+  <div class="wrap">
+    <p class="kicker reveal">What I bring to the team</p>
+    <h2 class="reveal">Three toolkits,<br>one operator.</h2>
+    <div class="skill-grid">
+      <div class="skill reveal">
+        <h3>📊 Analytics &amp; BI</h3>
+        <div class="items"><span class="chip">Python</span><span class="chip">SQL</span><span class="chip">Tableau</span><span class="chip">Power BI</span><span class="chip">Excel</span><span class="chip">Pandas</span></div>
+        <p class="proof">Proof: SQL/Python address deduplication and volume segmentation behind expansion to 15+ markets and 35%+ customer growth; dashboards that run a weekly operations review.</p>
+      </div>
+      <div class="skill reveal">
+        <h3>🧭 Program &amp; Operations</h3>
+        <div class="items"><span class="chip">Capacity planning</span><span class="chip">Forecasting</span><span class="chip">KPI systems</span><span class="chip">Root cause analysis</span><span class="chip">Stakeholder mgmt</span><span class="chip">Risk mitigation</span><span class="chip">Agile / Scrum</span><span class="chip">Jira</span></div>
+        <p class="proof">Proof: a 250K/day regional operation at the lowest cost per unit nationwide; a 4-month startup program delivered on time.</p>
+      </div>
+      <div class="skill reveal">
+        <h3>🤖 Automation &amp; Tools</h3>
+        <div class="items"><span class="chip">Flask</span><span class="chip">LangChain</span><span class="chip">spaCy</span><span class="chip">NiceGUI</span><span class="chip">OpenPyXL</span><span class="chip">MySQL</span><span class="chip">SQL Server</span><span class="chip">MongoDB</span></div>
+        <p class="proof">Proof: 3,000+ documents through automated pipelines, manual review down 60%, extraction accuracy up 25%. Bilingual: Mandarin native, English professional.</p>
+      </div>
     </div>
-    <div class="card reveal"><div class="icon">📊</div>
-      <h3>Data Analysis</h3>
-      <p>Film study, but for operations. SQL and Python to find the pattern, Tableau and Power BI to make it visible, and KPI systems that tell the team — in real time — whether the play is working.</p>
-      <div class="tags"><span class="tag">SQL</span><span class="tag">Python</span><span class="tag">BI Dashboards</span></div>
+  </div>
+</section>
+
+<!-- PERSONAL -->
+<section class="personal" id="life">
+  <div class="corner l">06 · Off the clock</div>
+  <div class="corner r">Same brain, different field</div>
+  <div class="wrap">
+    <p class="kicker reveal" style="color:#FFE9B8">The human behind the dashboards</p>
+    <h2 class="reveal">Routes, playbooks,<br>and reading the field.</h2>
+    <p class="lede reveal">Two things I love outside work — traveling and football — turn out to be the same skills I use inside it: planning routes through unfamiliar territory, and knowing exactly what your role is when the play starts.</p>
+
+    <div class="route reveal" aria-label="Countries visited">
+      <span class="stop">🇬🇧 United Kingdom</span><span class="arrow">→</span>
+      <span class="stop">🇫🇷 France</span><span class="arrow">→</span>
+      <span class="stop">🇩🇪 Germany</span><span class="arrow">→</span>
+      <span class="stop">🇮🇹 Italy</span><span class="arrow">→</span>
+      <span class="stop">🇨🇭 Switzerland</span><span class="arrow">→</span>
+      <span class="stop">🇲🇾 Malaysia</span><span class="arrow">→</span>
+      <span class="stop home">🇺🇸 United States · home base Chicago</span>
+    </div>
+
+    <div class="personal-grid">
+      <article class="p-card reveal">
+        <span class="emoji">✈️</span>
+        <h3>Traveler, route-planner</h3>
+        <p>Seven countries so far — five across Europe, Malaysia in Southeast Asia, and now building a life and career in the US. Every trip is a small logistics program: routes, timing, buffers for the unexpected, and respect for how differently places work.</p>
+        <p>That maps directly onto my work: <b>expanding operations into 15+ regional markets</b>, coordinating with overseas warehouses across cultures and time zones, and staying calm when the plan meets reality. Cross-cultural communication isn't a bullet point for me — it's how I got here.</p>
+      </article>
+      <article class="p-card reveal">
+        <span class="emoji">🏈</span>
+        <h3>Football, one element of many</h3>
+        <p>I used to play <b>wide receiver</b> — run the route exactly as drawn, be where the quarterback expects you, earn trust rep by rep. The position I admire most now is <b>quarterback</b>: read the defense before the snap, call the audible when the picture changes.</p>
+        <p>That's my management style in one image: <b>execution-end empathy plus whole-field vision</b>. Clear roles, one scoreboard, adjust fast, no hero ball. It's a small part of who I am — but it explains a lot about how I run a team.</p>
+      </article>
     </div>
   </div>
 </section>
 
-<section>
-  <div class="looking reveal">
-    <div class="kicker">Next chapter</div>
-    <h2>What I'm looking for</h2>
-    <p>Program management roles with a data-analytics core — Strategy &amp; Operations, data &amp; analytics programs, business analysis, or ads/gTech analytics — in the San Francisco Bay Area, and logistics operations roles in Los Angeles. Operations scale, analytics depth, and a track record of shipping programs cross-functionally.</p>
-    <a class="btn primary" href="mailto:lzh502@outlook.com">Let's talk</a>
+<!-- LOOKING FOR -->
+<section class="looking">
+  <div class="corner l">07 · Next chapter</div>
+  <div class="corner r">Relocating with intent</div>
+  <div class="wrap">
+    <p class="kicker reveal">What I'm looking for</p>
+    <h2 class="reveal">Two coasts,<br>one direction.</h2>
+    <div class="look-grid">
+      <div class="look reveal">
+        <div class="city">San Francisco Bay Area · First choice</div>
+        <h3>Program roles with a data core</h3>
+        <p>Strategy &amp; operations, program management for data &amp; analytics, business analysis — roles where running the operation and building its measurement system are the same job. Tech and advertising teams very welcome; it doesn't have to be logistics.</p>
+      </div>
+      <div class="look reveal">
+        <div class="city">Los Angeles · Also home</div>
+        <h3>Logistics operations leadership</h3>
+        <p>Warehouse and regional operations roles where bilingual coordination, capacity planning, and KPI discipline matter — the work I do today, at the next scale.</p>
+      </div>
+    </div>
+    <p class="edu reveal"><b>Education, once and briefly:</b> M.S. in Project Management, Northeastern University (2023) · B.A. in Public Utilities Management, Wuhan University of Technology (2020).</p>
   </div>
 </section>
 
-<section class="contact" id="contact">
-  <div class="kicker reveal">Contact</div>
-  <h2 class="reveal">Get in touch</h2>
-  <p class="sub reveal">Usually replies within a day</p>
-  <div class="row">
-    <a class="card-link reveal" href="mailto:lzh502@outlook.com"><div class="label">Email</div>lzh502@outlook.com</a>
-    <a class="card-link reveal" href="https://www.linkedin.com/in/zhenghang-li/"><div class="label">LinkedIn</div>linkedin.com/in/zhenghang-li</a>
-    <a class="card-link reveal" href="https://github.com/Ken-Zhenghang"><div class="label">GitHub</div>github.com/Ken-Zhenghang</a>
+<!-- CONTACT -->
+<footer id="contact">
+  <div class="corner l" style="color:var(--cream)">08 · Contact</div>
+  <div class="corner r" style="color:var(--cream)">Replies within a day</div>
+  <div class="wrap">
+    <p class="kicker reveal">Let's talk</p>
+    <h2 class="reveal">Have a program<br>that needs a scoreboard?</h2>
+    <p class="lede reveal">I'm Ken Li (Zhenghang Li), based in Chicago and open to relocating to the San Francisco Bay Area or Los Angeles. The fastest way to reach me is email or LinkedIn.</p>
+    <div class="contact-row reveal">
+      <a href="mailto:lzh502@outlook.com">lzh502@outlook.com</a>
+      <a href="https://www.linkedin.com/in/zhenghang-li">LinkedIn ↗</a>
+      <a href="https://github.com/Ken-Zhenghang">GitHub ↗</a>
+      <a href="tel:+18573343671">(857) 334-3671</a>
+      <a href="resume-program-data.html">Resume — Program &amp; Data</a>
+      <a href="resume-logistics-operations.html">Resume — Logistics Ops</a>
+    </div>
+    <div class="foot-meta">
+      <span>Ken Li · Program × Data</span>
+      <span>Chicago → SF Bay Area / Los Angeles</span>
+      <span>2023 — 2026</span>
+    </div>
   </div>
-</section>
-
-<footer>© 2026 Zhenghang (Ken) Li · M.S. Project Management, Northeastern University (2023) · B.A. Wuhan University of Technology (2020)</footer>
+</footer>
 
 <script>
-(function(){
-  var words=["SQL","Python","Tableau","Power BI","Program Management","Capacity Planning","KPI Systems","Forecasting","LangChain","Automation","Stakeholder Management","Root Cause Analysis"];
-  var line=words.join("  ✦  ")+"  ✦  ";
-  document.getElementById('marquee-track').textContent=line+line;
-
-  var bar=document.getElementById('progress');
-  addEventListener('scroll',function(){
-    var h=document.documentElement;
-    bar.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%';
+// scroll reveal
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+// number counters
+const fmt=n=>n.toLocaleString('en-US');
+const cio=new IntersectionObserver(es=>es.forEach(e=>{
+  if(!e.isIntersecting)return; cio.unobserve(e.target);
+  const target=+e.target.dataset.count,t0=performance.now(),dur=1600;
+  const tick=t=>{const p=Math.min((t-t0)/dur,1),ease=1-Math.pow(1-p,3);
+    e.target.textContent=fmt(Math.round(target*ease));
+    if(p<1)requestAnimationFrame(tick)};
+  requestAnimationFrame(tick);
+}),{threshold:.4});
+document.querySelectorAll('[data-count]').forEach(el=>cio.observe(el));
+// gentle hero parallax
+const fig=document.querySelector('.hero-figure');
+if(fig&&matchMedia('(pointer:fine)').matches){
+  addEventListener('mousemove',e=>{
+    const x=(e.clientX/innerWidth-.5)*10,y=(e.clientY/innerHeight-.5)*8;
+    fig.style.transform=`translate(${x}px,${y}px)`;
   },{passive:true});
-
-  var io=new IntersectionObserver(function(es){
-    es.forEach(function(e,i){
-      if(e.isIntersecting){
-        e.target.style.transitionDelay=(Math.min(i,5)*70)+'ms';
-        e.target.classList.add('in');
-        io.unobserve(e.target);
-      }
-    });
-  },{threshold:.12});
-  document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
-
-  var cio=new IntersectionObserver(function(es){
-    es.forEach(function(e){
-      if(!e.isIntersecting)return;
-      cio.unobserve(e.target);
-      var target=+e.target.dataset.target,start=null;
-      function step(ts){
-        if(!start)start=ts;
-        var p=Math.min((ts-start)/1500,1);
-        var eased=1-Math.pow(1-p,3);
-        e.target.textContent=Math.round(target*eased).toLocaleString();
-        if(p<1)requestAnimationFrame(step);
-      }
-      requestAnimationFrame(step);
-    });
-  },{threshold:.5});
-  document.querySelectorAll('.count').forEach(function(el){cio.observe(el)});
-
-  document.querySelectorAll('.card').forEach(function(card){
-    card.addEventListener('mousemove',function(ev){
-      var r=card.getBoundingClientRect();
-      var x=(ev.clientX-r.left)/r.width,y=(ev.clientY-r.top)/r.height;
-      card.style.setProperty('--mx',(x*100)+'%');
-      card.style.setProperty('--my',(y*100)+'%');
-      card.style.transform='perspective(900px) rotateX('+((0.5-y)*6)+'deg) rotateY('+((x-0.5)*6)+'deg) translateY(-4px)';
-    });
-    card.addEventListener('mouseleave',function(){card.style.transform=''});
-  });
-})();
+}
 </script>
 </body>
 </html>
